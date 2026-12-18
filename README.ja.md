@@ -104,4 +104,4 @@ dupehunt undo j2.json                                                 # 各パ�
 
 ## ライセンス
 
-Proprietary. All rights reserved. See LICENSE.
+[Apache License 2.0](LICENSE-APACHE) または [MIT License](LICENSE-MIT) のいずれかを選んで利用できます。

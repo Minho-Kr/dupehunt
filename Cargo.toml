@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Fast duplicate file finder with similar-image detection, safe undoable actions and a hash cache"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/dupehunt"
 publish = false
 
